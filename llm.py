@@ -10,10 +10,6 @@ import os
 
 from dotenv import load_dotenv
 
-# Workaround kept from the original code: replaces CrewAI's internal
-# mark_cache_breakpoint with a no-op. This patches CrewAI internals, so it may
-# stop working after a CrewAI upgrade; keep the CrewAI version pinned in
-# requirements.txt and remove this block once it is no longer needed.
 try:
     import crewai.llms.cache as _crewai_cache
     _crewai_cache.mark_cache_breakpoint = lambda msg: msg
