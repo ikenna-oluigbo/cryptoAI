@@ -1,0 +1,7 @@
+# Pin these to the versions you have working, e.g. run `pip show crewai`
+# and change the line to crewai==<that version>. llm.py patches CrewAI
+# internals, so an unpinned upgrade can break it.
+crewai
+litellm
+ccxt
+python-dotenv
