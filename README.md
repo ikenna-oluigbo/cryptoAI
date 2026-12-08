@@ -480,10 +480,6 @@ Please **never commit your `.env` file**. It is already listed in `.gitignore`.
 
 ---
 
-## 📄 License
-
-No license has been chosen yet. Add a `LICENSE` file (for example [MIT](https://choosealicense.com/licenses/mit/)) to let others use and modify the code.
-
 <div align="center">
 
 <br/>
