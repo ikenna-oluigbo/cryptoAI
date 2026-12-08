@@ -464,8 +464,6 @@ Contributions are welcome! 🎉
 3. 💾 Commit your changes: `git commit -m "Add my idea"`
 4. 🚀 Push and open a pull request
 
-Please **never commit your `.env` file**. It is already listed in `.gitignore`.
-
 ---
 
 ## ⚠️ Disclaimer
